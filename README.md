@@ -1,7 +1,4 @@
-# Giovanni-s-room-hang-man
-room
 
-<script>
 "use strict";
 
 const PHRASE = "GIOVANNI'S ROOM";
